@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>add_course</title>
+        <link rel="stylesheet" href="css/style.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="my-courses.html">My courses</a></li>
+                    <li><a href="add-course.html">Add course</a></li>
+                    <li><a href="contact-us.html">Contact us</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <div class="add-container">
+                <h1>Add Course</h1>
+                <section class="form">
+                    <form action="test.php" method="post">
+                        <div class="input-scale">
+                            <label for="course-name">Course name :</label>
+                            <input name="course-name" id="course-name" type="text">
+                        </div>
+                        <div class="input-scale">
+                            <label for="instructor">Instructor :</label>
+                            <input name="instructor" id="instructor" type="text">
+                        </div>
+                        <div class="input-scale">
+                            <label for="credit-hours">Credit-Hourse :</label>
+                            <input name="credit-hours" id="credit-hours" type="number" min="0" max="10" value="0">
+                        </div>
+                        <div class="input-scale">
+                            <label for="notes">Notes :</label>
+                            <input name="notes" id="lab" type="text">
+                        </div>
+                        <div  class="submit">
+                            <input value="Enter"type="submit">
+                        </div>
+                    </form>
+                </section>
+            </div>
+        </main>
+        <footer>
+            <p>developed by Marwan Amr</p>
+        </footer>
+    </body>
+</html>

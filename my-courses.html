@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>my_courses</title>
+        <link rel="stylesheet" href="css/style.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="my-courses.html">My courses</a></li>
+                    <li><a href="add-course.html">Add course</a></li>
+                    <li><a href="contact-us.html">Contact us</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <table>
+                <caption>My courses</caption>
+                <thead>
+                    <tr><td>Course name</td><td>Instructor</td><td>Credit Hours</td><td>Notes</td></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Introduction to Programming</td>
+                        <td>Dr. Ahmed</td>
+                        <td>3</td>
+                        <td>lab 4</td>
+                    </tr>
+                    <tr>
+                        <td>Mathematics I</td>
+                        <td>Dr. Sara</td>
+                        <td>4</td>
+                        <td>lab 12</td>
+                    </tr>
+                    <tr>
+                        <td>data analysis</td>
+                        <td>Dr. Khaled</td>
+                        <td>3</td>
+                        <td>Lab 6</td>
+                    </tr>
+                    <tr>
+                        <td>Electronics</td>
+                        <td>Dr. Mona</td>
+                        <td>3</td>
+                        <td>lab 15</td>
+                    </tr>
+                    <tr>
+                        <td>English</td>
+                        <td>Dr. Omar</td>
+                        <td>2</td>
+                        <td>lab 1</td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="info-cards">
+                <div class="info-card">
+                    <h3>Total Courses</h3>
+                    <p>5</p>
+                </div>
+                <div class="info-card">
+                    <h3>Total Credits Hours</h3>
+                    <p>15</p>
+                </div>
+            </div>
+            <section class="progress">
+                <div class="checkboxs-container-with-p">
+                    <p>Enter the courses you have completed</p>
+                    <hr>
+                    <div class="checkboxs-container">
+                        <div class="input-scale">
+                            <input id="intro-prog" type="checkbox">
+                            <label for="intro-prog">Introduction to Programming</label>
+                        </div>
+                        <div class="input-scale">
+                            <input id="math-1" type="checkbox">
+                            <label for="math-1">Mathematics I</label>
+                        </div>
+                        <div class="input-scale">
+                            <input id="data-analysis" type="checkbox">
+                            <label for="data-analysis">Data Analysis</label>
+                        </div>
+                        <div class="input-scale">
+                            <input id="electronics" type="checkbox">
+                            <label for="electronics">Electronics</label>
+                        </div>
+                        <div class="input-scale">
+                            <input id="english" type="checkbox">
+                            <label for="english">English</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="progress-bar-container">
+                    <p>Hours Completed : 3</p>
+                    <progress id="Hours" value="2" max="15"> 2</progress>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>developed by Marwan Amr</p>
+        </footer>
+        
+    </body>
+</html>
